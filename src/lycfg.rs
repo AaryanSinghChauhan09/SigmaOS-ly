@@ -143,6 +143,11 @@ impl LyConfig {
         self.pairs.len()
     }
 
+    /// Whether the config has no keys.
+    pub fn is_empty(&self) -> bool {
+        self.pairs.is_empty()
+    }
+
     /// Render back to ly.cfg text.
     pub fn render(&self) -> String {
         let mut out = String::new();
