@@ -11,11 +11,9 @@ use std::path::PathBuf;
 use std::process::ExitCode;
 
 fn default_path() -> PathBuf {
-    for p in ["/etc/ly/ly.cfg"] {
-        let pb = PathBuf::from(p);
-        if pb.exists() {
-            return pb;
-        }
+    let sys = PathBuf::from("/etc/ly/ly.cfg");
+    if sys.exists() {
+        return sys;
     }
     if let Ok(h) = std::env::var("HOME") {
         return PathBuf::from(h).join(".config/ly/ly.cfg");
