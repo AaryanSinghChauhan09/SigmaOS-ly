@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ly-maintenance
-description: Maintain SigmaOS-ly (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-ly (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-ly Maintenance & Parity Skill
