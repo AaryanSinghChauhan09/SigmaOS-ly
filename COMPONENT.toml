@@ -3,7 +3,7 @@ name = "SigmaOS-ly"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Ly TTY display-manager config (ly.cfg) parser"
 upstream = []
 
 [contract]
