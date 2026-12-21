@@ -1,6 +1,6 @@
 # SigmaOS-ly Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+Ly TTY display-manager config (ly.cfg) parser
 
 ## Component contract
 

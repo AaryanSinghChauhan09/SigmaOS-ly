@@ -1,10 +1,10 @@
 # SigmaOS-ly
 
-No GitHub description is set; component scope remains unclassified
+Ly TTY display-manager config (ly.cfg) parser
 
 ## Overview
 
-`SigmaOS-ly` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-ly` — Ly TTY display-manager config (ly.cfg) parser. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
