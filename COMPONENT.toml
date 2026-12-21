@@ -7,7 +7,7 @@ description = "Ly TTY display-manager config (ly.cfg) parser"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-ly"]
 depends_on = []
 
 [maturity]
