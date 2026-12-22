@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Ly TTY display-manager config (ly.cfg) parser.
+- **Description:** Ly TTY display-manager config (ly.cfg) parser
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-ly` · Version `0.1.0` · Kind `terminal_emulator` · Category `Terminal`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
