@@ -3,7 +3,7 @@ name = "sigmaos_ly"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS ly component SigmaOS-native component"
+description = "Ly TTY display-manager config (ly.cfg) parser"
 
 [lib]
 name = "sigmaos_ly"
