@@ -4,7 +4,7 @@ Ly TTY display-manager config (ly.cfg) parser
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-ly`
 - **Maturity:** Implemented
 - **Language:** rust
 
